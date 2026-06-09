@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Guard — Thief Protection</string>
+
+    <!-- Guard status -->
+    <string name="guard_active">🛡 Guard is Active</string>
+    <string name="guard_inactive">🔓 Guard is Off</string>
+    <string name="guard_toggle_label">Enable Guard</string>
+
+    <!-- Setup -->
+    <string name="setup_title">Setup Guard</string>
+    <string name="trusted_number_hint">Trusted phone number (e.g. +8801XXXXXXXXX)</string>
+    <string name="pin_hint">Set a 4–6 digit PIN to protect app settings</string>
+    <string name="backend_url_hint">Backend URL (e.g. https://your-api.com)</string>
+    <string name="sms_code_hint">SMS command code (default: GUARD)</string>
+    <string name="save_settings">Save Settings</string>
+    <string name="settings_saved">Settings saved ✓</string>
+
+    <!-- Buttons -->
+    <string name="btn_activate_admin">Activate Device Admin</string>
+    <string name="btn_lock_device">🔒 Lock Device</string>
+    <string name="btn_sound_siren">🔊 Sound Siren</string>
+    <string name="btn_stop_siren">🔇 Stop Siren</string>
+    <string name="btn_wipe_device">⚠️ Remote Wipe</string>
+    <string name="btn_settings">Settings</string>
+
+    <!-- Incidents -->
+    <string name="incidents_title">Recent Incidents</string>
+    <string name="no_incidents">No incidents recorded yet.\nGuard is watching…</string>
+    <string name="incident_count">%d incident(s) recorded</string>
+
+    <!-- Admin -->
+    <string name="admin_warning">⚠️ Device Admin required for Lock &amp; Wipe</string>
+    <string name="admin_active">Device Admin: Active ✓</string>
+
+    <!-- Wipe dialog -->
+    <string name="wipe_title">⚠️ Remote Wipe</string>
+    <string name="wipe_message">This will FACTORY RESET the device. All data will be permanently erased. This cannot be undone.\n\nAre you sure?</string>
+    <string name="wipe_confirm">WIPE NOW</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Notifications -->
+    <string name="notif_guard_title">Guard Active</string>
+    <string name="notif_guard_body">Thief protection is monitoring your device</string>
+    <string name="notif_alert_title">⚠️ Security Alert</string>
+    <string name="notif_alert_body">Suspicious activity detected. Tap to view.</string>
+
+    <!-- Permissions -->
+    <string name="perm_camera">Camera permission is required to capture thief photos</string>
+    <string name="perm_location">Location permission is required to log incident coordinates</string>
+    <string name="perm_sms">SMS permission is required to send alerts to your trusted number</string>
+    <string name="perm_phone">Phone state permission is required to detect SIM card changes</string>
+    <string name="perm_notifications">Notification permission is required to alert you of incidents</string>
+
+    <!-- SMS commands -->
+    <string name="sms_help">SMS Commands:\n[CODE] LOCK\n[CODE] SIREN\n[CODE] STOP_SIREN\n[CODE] LOCATE\n[CODE] WIPE</string>
+
+    <!-- Errors -->
+    <string name="error_no_trusted_number">Please set a trusted phone number first</string>
+    <string name="error_no_pin">Please set a PIN first</string>
+    <string name="error_upload_failed">Upload failed — will retry when online</string>
+</resources>

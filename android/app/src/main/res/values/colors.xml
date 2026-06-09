@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand -->
+    <color name="primary">#1A237E</color>
+    <color name="primary_dark">#0D0D0D</color>
+    <color name="primary_variant">#283593</color>
+    <color name="secondary">#FF6F00</color>
+    <color name="secondary_variant">#E65100</color>
+
+    <!-- Status -->
+    <color name="status_active">#2E7D32</color>
+    <color name="status_inactive">#B71C1C</color>
+    <color name="status_pending">#E65100</color>
+    <color name="status_uploading">#1565C0</color>
+
+    <!-- Surface -->
+    <color name="background">#0D0D0D</color>
+    <color name="surface">#1A1A2E</color>
+    <color name="surface_variant">#16213E</color>
+    <color name="card_background">#1E1E3A</color>
+    <color name="divider">#2A2A4A</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0CC</color>
+    <color name="text_hint">#606080</color>
+
+    <!-- Alerts -->
+    <color name="alert_red">#FF1744</color>
+    <color name="alert_orange">#FF6D00</color>
+    <color name="success_green">#00E676</color>
+
+    <!-- Misc -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="overlay">#80000000</color>
+</resources>
